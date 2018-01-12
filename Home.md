@@ -20,12 +20,10 @@ D5Power游戏框架，包括了RPG游戏的基本功能驱动。
 > egret build
 
 ## 快速开始体验
-在Template目录中，放置了一套配置好的，包含D5Power库的项目模版，你可以直接使用Egret Wing打开。请注意观察egretProperties.json的扩展库配置，由于Template和前文提到的D5Power三个核心库目录在同一级，因此通过../D5SDK/bin/，../D5BitmapUI/bin/，../D5/bin/即可访问到对应的库。
+在XTemplate目录中，放置了一套配置好的，包含D5Power库的项目模版，你可以直接使用Egret Wing打开。请注意观察egretProperties.json的扩展库配置，由于XTemplate和前文提到的D5Power三个核心库目录在同一级，因此通过../D5SDK/bin/，../D5BitmapUI/bin/，../D5/bin/即可访问到对应的库。
 
 ## 演示代码
-如果你希望看到一些基于D5Power开发的简单游戏功能，可以打开Demo目录，这里整理了部分游戏功能的实现。可供学习参考。
-
-我们建议，通过Template编写代码，开始熟悉框架的相关功能。
+如果你希望看到一些基于D5Power开发的简单游戏功能，可以在XDemo目录中找到整理好的部分游戏功能的实现。可供学习参考。
 
 
 # 如何创建一个地图

@@ -2,7 +2,7 @@
 
 D5Power是一款基于[Egret Engine](http://www.egret.com)开发的游戏框架。包含了RPG游戏所必须的基本元素：地图、角色、任务、道具以及剧情控制。同时，D5Power也提供了创建这些元素所必须的工具，如地图编辑器、角色编辑器、任务编辑器等，可以帮助你快速的搭建RPG的游戏框架，创建游戏原型。在本游戏框架中，包含了一套基本的，基于位图驱动的UI引擎，以及对应的界面编辑器。让你可以方便的制作游戏界面。
 
-# 如何开始
+# 关于D5Power Engine
 D5Power是基于Egret Engine开发的。因此，在开始开发前，请确认您已部署好了Egret的开发环境。如果没有，请移步[Egret新手教程](http://developer.egret.com/cn/github/egret-docs/Engine2D/getStarted/helloWorld/index.html)
 
 从GitHub上获取到代码后，你可以看到D5SDK、D5BitmapUI、D5三个主要目录。
@@ -21,3 +21,5 @@ D5Power游戏框架，包括了RPG游戏的基本功能驱动。
 
 ## 快速开始体验
 在项目的D5PowerTemplate目录中，放置了一套配置好的，包含最新D5Power库的项目模版，你可以直接使用Egret Wing打开。在src/Main.ts的onAddToStage方法中开始自己的程序编写即可。
+
+具体的快速体验操作流程，您可以[参考这里](https://github.com/D5PowerStudio/D5Power/wiki/%E5%BF%AB%E9%80%9F%E4%BD%93%E9%AA%8C)

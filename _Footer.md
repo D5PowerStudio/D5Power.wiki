@@ -1,1 +1,1 @@
-Microgame Information Technology
+Copyright [c] 2008-2019 D5Power.com Allrights reserved.
